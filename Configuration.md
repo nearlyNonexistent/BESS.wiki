@@ -1,0 +1,1 @@
+create a config.json based on instructions in exampleConfig.json
