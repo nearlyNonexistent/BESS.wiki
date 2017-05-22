@@ -8,4 +8,6 @@ install ffmpeg and add to system path?
 
 git clone [this repository] master branch
 
+create a config file (see: configuration)
+
 python ./main.py
